@@ -3,7 +3,7 @@
 
 Entry for the make.fun bounty [The Houseplant's Complaint, One Line](https://make.fun/bounty/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb).
 
-> Day seven, no water, leaves drooping — I am literally drying out while you scroll your phone, human.
+> Day seven, I'm crispy and shedding leaves — water me today or start shopping for a plastic replacement, human.
 
 ## Run
 

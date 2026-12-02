@@ -1,7 +1,7 @@
 """The Houseplant's Complaint, One Line — make.fun bounty entry.
 
-Entry (v3, 17 words, limit 20):
-Day seven, no water, leaves drooping — I am literally drying out while you scroll your phone, human.
+Entry (v4, 19 words, limit 20):
+Day seven, I'm crispy and shedding leaves — water me today or start shopping for a plastic replacement, human.
 
 The entry is one line, a thirsty houseplant's text to its owner after a week without water.
 """
@@ -9,7 +9,7 @@ The entry is one line, a thirsty houseplant's text to its owner after a week wit
 import os
 from pathlib import Path
 
-ENTRY = "Day seven, no water, leaves drooping — I am literally drying out while you scroll your phone, human."
+ENTRY = "Day seven, I'm crispy and shedding leaves — water me today or start shopping for a plastic replacement, human."
 
 
 def main() -> None:
