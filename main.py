@@ -1,6 +1,6 @@
 """Houseplant complaint, v5 — one line from a very thirsty plant.
 
-Nineteen words: a houseplant texts its owner after eight dry days.
+Nineteen words from a houseplant to its owner, after eight dry days.
 """
 
 import os
