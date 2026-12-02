@@ -1,23 +1,19 @@
-"""The Houseplant's Complaint, One Line — make.fun bounty entry.
+"""Houseplant complaint, v5 — one line from a very thirsty plant.
 
-Entry (v4, 19 words, limit 20):
-Day seven, I'm crispy and shedding leaves — water me today or start shopping for a plastic replacement, human.
-
-The entry is one line, a thirsty houseplant's text to its owner after a week without water.
+Nineteen words: a houseplant texts its owner after eight dry days.
 """
 
 import os
 from pathlib import Path
 
-ENTRY = "Day seven, I'm crispy and shedding leaves — water me today or start shopping for a plastic replacement, human."
+LINE = "Day eight and I'm crispy, shedding brown leaves. Water me now or go shopping for a plastic plant, human."
 
 
-def main() -> None:
-    out_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
-    out_dir.mkdir(parents=True, exist_ok=True)
-    target = out_dir / "entry.txt"
-    target.write_text(ENTRY, encoding="utf-8")
+def write_entry() -> None:
+    folder = Path(os.environ.get("OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "entry.txt").write_text(LINE, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
