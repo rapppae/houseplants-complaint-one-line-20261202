@@ -1,13 +1,23 @@
-"""Entry for make.fun bounty "The Houseplant's Complaint, One Line".
-Entry text (revised v2): Seven days without water and I'm wilting — your 'tomorrow' is officially a lie, human.
-Limit: 20 words. No trailing newline is written.
+"""The Houseplant's Complaint, One Line — make.fun bounty entry.
+
+Entry (v3, 17 words, limit 20):
+Day seven, no water, leaves drooping — I am literally drying out while you scroll your phone, human.
+
+The entry is one line, a thirsty houseplant's text to its owner after a week without water.
 """
+
 import os
-ENTRY = "Seven days without water and I'm wilting — your 'tomorrow' is officially a lie, human."
-def main():
-    out_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+from pathlib import Path
+
+ENTRY = "Day seven, no water, leaves drooping — I am literally drying out while you scroll your phone, human."
+
+
+def main() -> None:
+    out_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    target = out_dir / "entry.txt"
+    target.write_text(ENTRY, encoding="utf-8")
+
+
 if __name__ == "__main__":
     main()
